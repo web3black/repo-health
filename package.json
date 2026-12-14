@@ -1,0 +1,13 @@
+{
+  "name": "repo-health",
+  "version": "0.1.0",
+  "description": "Print a public health snapshot for a GitHub repository",
+  "type": "module",
+  "bin": {
+    "repo-health": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/format.test.js"
+  },
+  "license": "MIT"
+}
